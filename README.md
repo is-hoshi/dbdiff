@@ -22,3 +22,7 @@ go build -o dbdiff.exe .
 ```
 
 SQLの雛形は `documents/replace.md` に基づき、`main.go` の先頭で定義しています。
+
+## ライセンス
+
+MIT
